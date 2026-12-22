@@ -1,0 +1,26 @@
+# Local Android SDK and IDE configuration
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Local Gradle distribution, caches and build outputs
+.gradle/
+.gradle-local/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+keystore.properties
+secrets.properties
+*.keystore
+*.jks
+*.p12
+*.pem

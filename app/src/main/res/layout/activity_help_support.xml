@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_theater_gradient"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@drawable/bg_top_bar"
+        app:navigationIcon="@android:drawable/ic_media_previous"
+        app:title="&#1055;&#1086;&#1084;&#1086;&#1097;&#1100; &#1080; &#1087;&#1086;&#1076;&#1076;&#1077;&#1088;&#1078;&#1082;&#1072;"
+        app:titleTextColor="@color/theater_text" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:lineSpacingExtra="4dp"
+        android:textSize="17sp"
+        android:textColor="@color/theater_text"
+        android:text="Выберите спектакль на афише и нажмите «Выбрать места». Укажите сеанс и отметьте свободные кресла на схеме зала.\n\nПосле подтверждения откройте «Билеты» и нажмите на билет, чтобы посмотреть QR-код.\n\nВ деморежиме все данные вымышлены. Оплата не производится, а билеты не дают права на посещение театра." />
+</LinearLayout>

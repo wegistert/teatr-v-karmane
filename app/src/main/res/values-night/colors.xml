@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Night palette -->
+    <color name="theater_bg">#050D1E</color>
+    <color name="theater_bg_2">#071B37</color>
+    <color name="theater_surface">#0C2A55</color>
+    <color name="theater_surface_2">#123D77</color>
+    <color name="theater_card">#173F79</color>
+    <color name="theater_card_soft">#1D5A9E</color>
+    <color name="theater_stroke">#2B78B7</color>
+    <color name="theater_cyan">#65D9FF</color>
+    <color name="theater_cyan_bright">#8BEAFF</color>
+    <color name="theater_blue">#4C8DFF</color>
+    <color name="theater_text">#F2F8FF</color>
+    <color name="theater_text_muted">#B9C7DA</color>
+    <color name="theater_text_dim">#7FA6C7</color>
+
+    <color name="primary_blue">#4C8DFF</color>
+    <color name="primary_light_blue">#65D9FF</color>
+    <color name="dark_bg">#050D1E</color>
+    <color name="card_bg">#0C2A55</color>
+    <color name="text_primary">#F2F8FF</color>
+    <color name="text_secondary">#B9C7DA</color>
+
+    <color name="purple_200">#8BEAFF</color>
+    <color name="purple_500">#4C8DFF</color>
+    <color name="purple_700">#123D77</color>
+    <color name="teal_200">#65D9FF</color>
+    <color name="teal_700">#2B78B7</color>
+
+    <color name="seat_free">#39C88F</color>
+    <color name="seat_selected">#65D9FF</color>
+    <color name="seat_booked">#526178</color>
+</resources>

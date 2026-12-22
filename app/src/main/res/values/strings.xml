@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Театр в кармане</string>
+    <string name="splash_title">Театр в кармане</string>
+    <string name="login_title">Вход</string>
+    <string name="register_title">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="name">Имя</string>
+    <string name="login_button">Войти</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+    <string name="register_link">Зарегистрироваться</string>
+    <string name="login_link">Войти</string>
+
+    <!-- Главный экран -->
+    <string name="main_title">Афиша</string>
+    <string name="favorites">Билеты</string>
+    <string name="profile">Профиль</string>
+    <string name="logout">Выйти</string>
+
+    <!-- Сообщения -->
+    <string name="error_fill_fields">Заполните все поля</string>
+    <string name="error_password_match">Пароли не совпадают</string>
+    <string name="error_registration">Ошибка регистрации</string>
+    <string name="error_login">Ошибка входа</string>
+    <string name="success_registration">Регистрация успешна</string>
+</resources>

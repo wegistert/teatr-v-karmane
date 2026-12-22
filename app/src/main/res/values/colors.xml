@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Day palette -->
+    <color name="theater_bg">#F5F8FC</color>
+    <color name="theater_bg_2">#E9F0F9</color>
+    <color name="theater_surface">#FFFFFF</color>
+    <color name="theater_surface_2">#EEF4FB</color>
+    <color name="theater_card">#DCE8F7</color>
+    <color name="theater_card_soft">#CFE0F6</color>
+    <color name="theater_stroke">#A9C3E6</color>
+    <color name="theater_cyan">#0F8FB8</color>
+    <color name="theater_cyan_bright">#35AED4</color>
+    <color name="theater_blue">#2F6FD6</color>
+    <color name="theater_text">#132238</color>
+    <color name="theater_text_muted">#5B6F88</color>
+    <color name="theater_text_dim">#7D91AA</color>
+
+    <!-- Existing names remapped so Java/layouts keep working -->
+    <color name="primary_blue">#2F6FD6</color>
+    <color name="primary_light_blue">#35AED4</color>
+    <color name="dark_bg">#F5F8FC</color>
+    <color name="card_bg">#EEF4FB</color>
+    <color name="text_primary">#132238</color>
+    <color name="text_secondary">#5B6F88</color>
+
+    <color name="purple_200">#35AED4</color>
+    <color name="purple_500">#2F6FD6</color>
+    <color name="purple_700">#1F4FA2</color>
+    <color name="teal_200">#35AED4</color>
+    <color name="teal_700">#0F8FB8</color>
+
+    <color name="seat_free">#39C88F</color>
+    <color name="seat_selected">#62BAFF</color>
+    <color name="seat_booked">#526178</color>
+</resources>

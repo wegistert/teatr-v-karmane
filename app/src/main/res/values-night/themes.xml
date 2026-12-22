@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Teatr" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/theater_bg</item>
+        <item name="android:navigationBarColor">@color/theater_bg</item>
+        <item name="colorPrimary">@color/theater_blue</item>
+        <item name="colorSecondary">@color/theater_cyan</item>
+        <item name="colorSurface">@color/theater_surface</item>
+        <item name="colorOnSurface">@color/theater_text</item>
+        <item name="colorOnPrimary">@color/theater_bg</item>
+    </style>
+
+    <style name="Theme.Teatr" parent="Base.Theme.Teatr" />
+</resources>
