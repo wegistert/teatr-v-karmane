@@ -2,7 +2,6 @@
     <style name="Base.Theme.Teatr" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:fontFamily">sans-serif</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowLightNavigationBar">false</item>
         <item name="android:statusBarColor">@color/theater_bg</item>
         <item name="android:navigationBarColor">@color/theater_bg</item>
         <item name="colorPrimary">@color/theater_blue</item>
